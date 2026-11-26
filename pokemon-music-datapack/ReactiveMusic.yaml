@@ -90,8 +90,10 @@ entries:
         "VILLAGE",
         "DAY",
         "BLOCK=cobblemon:healing_machine,1",
-        "BLOCK=cobblemon:pc,1"
-#       # FIGURE OUT A BLOCK POKEMON CENTERS ALWAYS HAVE - RED/ORANGE WOOL? RED/ORANGE CONCRETE?
+        "BLOCK=cobblemon:pc,1",
+#       # THIS STUFF IS SPECIFICALLY HERE FOR COBBLEBUILDS POKECENTERS. ORANGE IS FOR PERSONAL PREFERENCE
+        "BLOCK=minecraft:red_concrete,30 || BLOCK=minecraft:orange_concrete,30",
+        "BLOCK=minecraft:white_concrete,15"
       ]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
@@ -103,8 +105,10 @@ entries:
         "VILLAGE",
         "NIGHT",
         "BLOCK=cobblemon:healing_machine,1",
-        "BLOCK=cobblemon:pc,1"
-#       # FIGURE OUT A BLOCK POKEMON CENTERS ALWAYS HAVE - RED/ORANGE WOOL? RED/ORANGE CONCRETE?
+        "BLOCK=cobblemon:pc,1",
+#       # THIS STUFF IS SPECIFICALLY HERE FOR COBBLEBUILDS POKECENTERS. ORANGE IS FOR PERSONAL PREFERENCE
+        "BLOCK=minecraft:red_concrete,30 || BLOCK=minecraft:orange_concrete,30",
+        "BLOCK=minecraft:white_concrete,15"
       ]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
@@ -140,7 +144,7 @@ entries:
 
   # 3. Desert / Arid / Badlands Settlements
   - events:
-      ["VILLAGE", "BIOMETAG=IS_BADLANDS || BIOMETAG=IS_DESERT || BIOME=desert"]
+      ["VILLAGE", "BIOMETAG=IS_BADLANDS || BIOMETAG=IS_DESERT"]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
     songs:
@@ -521,7 +525,7 @@ entries:
       - "dppt_mt._coronet"
       - "hgss_dark_cave" #Same theme as ice path and mt. silver
 
-  - events: ["BIOMETAG=IS_DESERT || BIOMETAG=IS_BADLANDS || BIOME=DESERT"]
+  - events: ["BIOMETAG=IS_DESERT || BIOMETAG=IS_BADLANDS"]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
     songs:
@@ -562,7 +566,7 @@ entries:
       - "hgss_route_47"
       - "dppt_valor_lakefront_day"
 
-  - events: [ "BIOMETAG=IS_SAVANNA || BIOME=windswept_hills || BIOMETAG=IS_SWAMP || BIOMETAG=IS_LUSH || BIOME=terralith:yellowstone" ]
+  - events: [ "BIOMETAG=IS_SAVANNA || BIOME=windswept_hills || BIOMETAG=IS_SWAMP || BIOMETAG=IS_LUSH || BIOME=terralith:yellowstone || BIOMETAG=IS_HOT" ]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
     songs:
