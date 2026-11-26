@@ -104,7 +104,7 @@ entries:
       - "dppt_pokemon_center_night"
 
   # 1. Snowy / Ice / Taiga Settlements
-  - events: [ "VILLAGE", "BIOME=snowy_plains || BIOME=grove || BIOMETAG=IS_SNOWY || BIOMETAG=IS_ICY || BIOME=FROZEN_RIVER"]
+  - events: ["VILLAGE", "BIOMETAG=IS_TAIGA || BIOMETAG=IS_SNOWY || BIOMETAG=IS_ICY || BIOME=frozen_river || BIOME=cold_ocean", "BIOMETAG=IS_COLD"]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
     songs:
@@ -495,7 +495,7 @@ entries:
       - "rse_petalburg_woods"
       - "bw_lostlorn_forest"
 
-  - events: [ "BIOME=snowy_plains || BIOME=grove || BIOMETAG=IS_SNOWY || BIOMETAG=IS_ICY || BIOME=FROZEN_RIVER" ]
+  - events: ["BIOMETAG=IS_TAIGA || BIOMETAG=IS_SNOWY || BIOMETAG=IS_ICY || BIOME=frozen_river || BIOME=cold_ocean", "BIOMETAG=IS_COLD"]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
     songs:
