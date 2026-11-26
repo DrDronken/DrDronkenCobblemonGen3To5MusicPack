@@ -138,6 +138,7 @@ entries:
       - "frlg_cinnabar_island"
       - "dppt_canalave_city"
       - "bw_undella_town_summer"
+      - "bw_undella_town_springautumnwinter"
       - "bw2_humilau_city"
       - "bw_unity_tower"
       - "rse_sootopolis_city"
@@ -158,7 +159,7 @@ entries:
       - "rse_sootopolis_city"
       - "rse_fallarbor_town"
 
-  - events: ["VILLAGE", "BIOMETAG=IS_FLORAL || BIOME=sunflower_plains"]
+  - events: ["VILLAGE", "BIOMETAG=IS_FLORAL"]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
     songs:
@@ -185,16 +186,16 @@ entries:
       - "bw_opelucid_city_black"
       - "bw_opelucid_city_white"
 
-  # 5. Forest / Swamp Woodland Settlements
-  - events: ["VILLAGE", "BIOMETAG=IS_FOREST || BIOMETAG=IS_SWAMP || BIOMETAG=IS_TAIGA"]
+  # 5. Forest / Swamp Woodland Settlements and jungle settlements
+  - events: ["VILLAGE", "BIOMETAG=IS_FOREST || BIOMETAG=IS_SWAMP || BIOMETAG=IS_TAIGA || BIOMETAG=IS_JUNGLE"]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
     songs:
       - "rse_petalburg_city"
       - "rse_rustboro_city"
       - "dppt_eterna_city_day"
-      - "rse_fortree_city"
       - "bw_striaton_city"
+      - "rse_fortree_city"
 
   - events: ["VILLAGE", "BIOME=soul_sand_valley"]
     forceStopMusicOnValid: true
@@ -202,7 +203,7 @@ entries:
     songs:
       - "frlg_lavender_town"
 
-  # 6. Plains / Meadows Standard Settlements (Plains Archetypes)
+  # 6. Plains / Meadows Settlements
   - events:
       [
         "VILLAGE",
@@ -233,7 +234,8 @@ entries:
       - "dppt_sandgem_town_day"
       - "dppt_solaceon_town_day"
 
-  # 7. Global / Dynamic Fallback Village Catch-all
+  # 7. Global fallback
+
   - events: ["VILLAGE"]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
@@ -403,10 +405,18 @@ entries:
       - "rse_mt._chimney"
       - "frlg_pokemon_mansion"
 
-  - events:
-      [
-        "BIOMETAG=IS_MOUNTAIN || BIOMETAG=IS_MOUNTAIN_PEAK || BIOMETAG=IS_MOUNTAIN_SLOPE"
-      ]
+  # Not sure if i should define this here or before plains.
+  - events: ["BIOMETAG=IS_FLORAL", "BIOMETAG=IS_PLAINS || BIOME=terralith:skylands_spring || BIOME=meadow || BIOME=cherry_grove"]
+    forceStopMusicOnValid: true
+    forceStartMusicOnValid: true
+    songs:
+      - "dppt_floaroma_town_day"
+      - "hgss_national_park"
+      - "rse_ever_grande_city"
+      - "dppt_route_203_day"
+      - "bw_undella_town_springautumnwinter"
+
+  - events: [ "BIOMETAG=IS_MOUNTAIN || BIOMETAG=IS_MOUNTAIN_PEAK || BIOMETAG=IS_MOUNTAIN_SLOPE" ]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
     songs:
@@ -536,7 +546,7 @@ entries:
       - "bw_route_10"
       - "rse_drought"
 
-  - events: [ "BIOME=meadow || BIOME=sunflower_plains || BIOME=plains || BIOMETAG=IS_PLAINS" ]
+  - events: [ "BIOMETAG=IS_PLAINS" ]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
     songs:
@@ -544,6 +554,7 @@ entries:
       - "bw_route_6_summer"
       - "bw_dreamyard"
       - "dppt_route_201_day"
+      - "dppt_route_203_day"
       - "dppt_route_205_day"
       - "dppt_route_209_day"
       - "hgss_route_3"
@@ -557,6 +568,7 @@ entries:
       - "hgss_national_park"
       - "rse_route_101"
       - "rse_route_104"
+
 
   - events: ["BIOMETAG=IS_BEACH"]
     forceStopMusicOnValid: true
