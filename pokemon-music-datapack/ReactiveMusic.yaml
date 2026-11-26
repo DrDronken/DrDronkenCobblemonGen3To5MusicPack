@@ -65,8 +65,16 @@ entries:
       - "dppt_route_216_day"
       - "dppt_route_216_night"
 
+  - events: ["HIGH_UP"]
+    forceStopMusicOnValid: true
+    forceStartMusicOnValid: true
+    songs:
+      - "bw_unity_tower"
+      - "bw_driftveil_drawbridge"
+      - "bw_marvelous_bridge"
+
   # ==========================================
-  # The end
+  # DISTORTION WORLD
   # ==========================================
 
   - events: ["DIM=THE_END || BLOCK=legendarymonuments:distortion_cobblestone,100"]
@@ -82,8 +90,8 @@ entries:
         "VILLAGE",
         "DAY",
         "BLOCK=cobblemon:healing_machine,1",
-        "BLOCK=cobblemon:pc,1",
-        "BLOCK=cobblemon:minecraft:quartz_stairs,1", # Cobblebuilds pokemon center
+        "BLOCK=cobblemon:pc,1"
+#       # FIGURE OUT A BLOCK POKEMON CENTERS ALWAYS HAVE - RED/ORANGE WOOL? RED/ORANGE CONCRETE?
       ]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
@@ -95,8 +103,8 @@ entries:
         "VILLAGE",
         "NIGHT",
         "BLOCK=cobblemon:healing_machine,1",
-        "BLOCK=cobblemon:pc,1",
-        "BLOCK=cobblemon:minecraft:quartz_stairs,1", # Cobblebuilds pokemon center
+        "BLOCK=cobblemon:pc,1"
+#       # FIGURE OUT A BLOCK POKEMON CENTERS ALWAYS HAVE - RED/ORANGE WOOL? RED/ORANGE CONCRETE?
       ]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
@@ -281,7 +289,7 @@ entries:
     songs:
       - "dppt_spear_pillar"
 
-  - events: [ "BLOCK=legendarymonuments:giratina_pedestal,1 " ]
+  - events: [ "BLOCK=legendarymonuments:giratina_pedestal,1" ]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
     songs:
@@ -311,49 +319,43 @@ entries:
     songs:
       - "frlg_deoxys_appearance"
 
-  - events: [ "BLOCK=legendarymonuments:regirock_lock,1 || BLOCK=legendarymonuments:regice_lock,1 || BLOCK=legendarymonuments:registeel_lock,1 " ]
+  - events: [ "BLOCK=legendarymonuments:regirock_lock,1 || BLOCK=legendarymonuments:regice_lock,1 || BLOCK=legendarymonuments:registeel_lock,1" ]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
     songs:
       - "rse_sealed_chamber"
 
-  - events: [ "BLOCK=legendarymonuments:cresellia_pedestal,1 || BLOCK=legendarymonuments:darkrai_pedestal,1 " ]
-    forceStopMusicOnValid: true
-    forceStartMusicOnValid: true
-    songs:
-      - "dppt_old_chateau"
-
-  - events: [ "BLOCK=legendarymonuments:groudon_pedestal,1 || BLOCK=legendarymonuments:kyogre_pedestal,1 " ]
+  - events: [ "BLOCK=legendarymonuments:groudon_pedestal,1 || BLOCK=legendarymonuments:kyogre_pedestal,1" ]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
     songs:
       - "rse_cave_of_origin"
 
-  - events: [ "BLOCK=legendarymonuments:rayquaza_pedestal,1 " ]
+  - events: [ "BLOCK=legendarymonuments:rayquaza_pedestal,1" ]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
     songs:
       - "rse_mt._chimney"
 
-  - events: [ "BLOCK=legendarymonuments:hooh_pedestal,1 " ]
+  - events: [ "BLOCK=legendarymonuments:hooh_pedestal,1" ]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
     songs:
       - "hgss_bell_tower"
 
-  - events: [ "BLOCK=legendarymonuments:lugia_pedestal,1 " ]
+  - events: [ "BLOCK=legendarymonuments:lugia_pedestal,1" ]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
     songs:
       - "hgss_union_cave"
 
-  - events: [ "BLOCK=legendarymonuments:suicune_pedestal,1 || BLOCK=legendarymonuments:entei_pedestal,1 || BLOCK=legendarymonuments:raikou_pedestal,1 " ]
+  - events: [ "BLOCK=legendarymonuments:suicune_pedestal,1 || BLOCK=legendarymonuments:entei_pedestal,1 || BLOCK=legendarymonuments:raikou_pedestal,1" ]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
     songs:
       - "hgss_burned_tower"
 
-  - events: [ "BLOCK=legendarymonuments:zekrom_pedestal,1 || BLOCK=legendarymonuments:reshirham_pedestal,1 || BLOCK=legendarymonuments:kyurem_pedestal,1 " ]
+  - events: [ "BLOCK=legendarymonuments:zekrom_pedestal,1 || BLOCK=legendarymonuments:reshirham_pedestal,1 || BLOCK=legendarymonuments:kyurem_pedestal,1" ]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
     songs:
@@ -536,6 +538,7 @@ entries:
     songs:
       - "bw_route_1"
       - "bw_route_6_summer"
+      - "bw_dreamyard"
       - "dppt_route_201_day"
       - "dppt_route_205_day"
       - "dppt_route_209_day"
@@ -573,10 +576,3 @@ entries:
       - "dppt_route_210_day"
       - "bw2_route_22_summer"
 
-  - events: ["HIGH_UP"]
-    forceStopMusicOnValid: true
-    forceStartMusicOnValid: true
-    songs:
-      - "bw_unity_tower"
-      - "bw_driftveil_drawbridge"
-      - "bw_marvelous_bridge"
