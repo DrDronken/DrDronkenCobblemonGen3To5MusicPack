@@ -30,7 +30,7 @@ entries:
       - "rse_title_screen"
 
 
-  - events: ["BIOMETAG=DEEP_OCEAN", "BLOCK=prismarine,200"]
+  - events: ["BIOMETAG=DEEP_OCEAN", "BLOCK=minecraft:prismarine,200"]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
     songs:
@@ -124,9 +124,10 @@ entries:
       - "dppt_snowpoint_city_night"
       - "bw_icirrus_city"
       - "bw2_frozen_city"
+      - "bw_undella_town_springautumnwinter" # Not entirely sure about this one but it ontains winter and it would pass imo
 
   # 2. Coastal / Ocean / Beach Settlements
-  - events: ["VILLAGE", "BIOMETAG=IS_OCEAN || BIOMETAG=IS_BEACH"]
+  - events: ["VILLAGE", "BIOMETAG=IS_OCEAN || BIOMETAG=IS_RIVER || BIOMETAG=IS_BEACH"]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
     songs:
@@ -198,11 +199,12 @@ entries:
       - "bw_striaton_city"
       - "rse_fortree_city"
 
-  - events: ["VILLAGE", "BIOME=soul_sand_valley"]
-    forceStopMusicOnValid: true
-    forceStartMusicOnValid: true
-    songs:
-      - "frlg_lavender_town"
+# What was i thinking? Is this even possible?
+  # - events: ["VILLAGE", "BIOME=soul_sand_valley"]
+  #   forceStopMusicOnValid: true
+  #   forceStartMusicOnValid: true
+  #   songs:
+  #     - "frlg_lavender_town"
 
   # 6. Plains / Meadows Settlements
   - events:
@@ -216,7 +218,6 @@ entries:
       - "hgss_goldenrod_city"
       - "hgss_celadon_city"
       - "hgss_cerulean_city"
-      - "dppt_jubilife_city"
       - "dppt_jubilife_city_day"
       - "dppt_hearthome_city_day"
       - "dppt_veilstone_city_day"
@@ -412,11 +413,12 @@ entries:
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
     songs:
+      - "bw_undella_town_springautumnwinter"
+      - "dppt_amity_square"
       - "dppt_floaroma_town_day"
+      - "dppt_route_203_day"
       - "hgss_national_park"
       - "rse_ever_grande_city"
-      - "dppt_route_203_day"
-      - "bw_undella_town_springautumnwinter"
 
   - events: [ "BIOMETAG=IS_MOUNTAIN || BIOMETAG=IS_MOUNTAIN_PEAK || BIOMETAG=IS_MOUNTAIN_SLOPE" ]
     forceStopMusicOnValid: true
@@ -432,6 +434,7 @@ entries:
       - "hgss_olivine_lighthouse"
       - "rse_mt._pyre"
       - "rse_mt._pyre_exterior"
+      - "bw_victory_road"
 
   - events: ["UNDERGROUND || DEEP_UNDERGROUND || BIOMETAG=IS_CAVE"]
     forceStopMusicOnValid: true
@@ -448,14 +451,13 @@ entries:
       - "rse_victory_road"
       - "dppt_victory_road"
       - "hgss_victory_road"
-      - "bw_victory_road"
       - "rse_sealed_chamber"
       - "bw2_underground_ruins"
       - "bw_chargestone_cave"
       - "dppt_oreburgh_mine"
       - "frlg_mt._moon"
 
-  - events: ["BIOMETAG=IS_RIVER || BIOME=river || BIOMETAG=IS_OCEAN || BOAT"]
+  - events: ["BIOMETAG=IS_RIVER || BIOMETAG=IS_OCEAN || BOAT"]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
     songs:
@@ -469,6 +471,7 @@ entries:
       - "rse_route_110"
       - "hgss_route_47"
       - "bw_royal_unova"
+      - "dppt_lake"
 
   # - events: ["BIOMETAG=IS_FOREST || BIOMETAG=IS_SWAMP || BIOMETAG=IS_TAIGA"]
   #   forceStopMusicOnValid: true
@@ -483,12 +486,20 @@ entries:
   #     - "bw_white_forest"
   #     - "dppt_lake"
 
+  - events: ["BIOMETAG=IS_JUNGLE || BIOME=JUNGLE "]
+    forceStopMusicOnValid: true
+    forceStartMusicOnValid: true
+    songs:
+      - "rse_safari_zone"
+      - "rse_route_119"
+      - "rse_route_120"
+      - "rse_fortree_city" #Because of the lack of appropriate themes
+
   - events: ["BIOMETAG=IS_FOREST || BIOMETAG=IS_TAIGA", "DAY"]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
     songs:
       - "dppt_eterna_forest"
-      - "dppt_lake"
       - "bw_musical_forest_stroll"
       - "bw_white_forest"
       - "bw_lostlorn_forest"
@@ -572,6 +583,8 @@ entries:
       - "hgss_route_38"
       - "hgss_route_42"
       - "hgss_route_29"
+      - "hgss_safari_zone"
+      - "hgss_safari_zone_gate"
       - "hgss_national_park"
       - "rse_route_101"
       - "rse_route_104"
