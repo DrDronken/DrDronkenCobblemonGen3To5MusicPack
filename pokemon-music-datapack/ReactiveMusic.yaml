@@ -150,7 +150,6 @@ entries:
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
     songs:
-      - "hgss_ecruteak_city"
       - "hgss_cianwood_city"
       - "dppt_sunyshore_city_day"
       - "bw_mistralton_city"
@@ -198,6 +197,7 @@ entries:
       - "dppt_eterna_city_day"
       - "bw_striaton_city"
       - "rse_fortree_city"
+      - "hgss_ecruteak_city"
 
 # What was i thinking? Is this even possible?
   # - events: ["VILLAGE", "BIOME=soul_sand_valley"]
@@ -420,6 +420,14 @@ entries:
       - "hgss_national_park"
       - "rse_ever_grande_city"
 
+  - events: ["BIOMETAG=IS_MOUNTAIN || BIOMETAG=IS_MOUNTAIN_PEAK || BIOMETAG=IS_MOUNTAIN_SLOPE", "BIOMETAG=IS_SNOWY || BIOMETAG=IS_ICY"]
+    forceStopMusicOnValid: true
+    forceStartMusicOnValid: true
+    songs:
+      - "bw2_frozen_city"
+      - "dppt_mt._coronet"
+      - "hgss_dark_cave" #Same theme as ice path and mt. silver
+
   - events: [ "BIOMETAG=IS_MOUNTAIN || BIOMETAG=IS_MOUNTAIN_PEAK || BIOMETAG=IS_MOUNTAIN_SLOPE" ]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
@@ -495,6 +503,23 @@ entries:
       - "rse_route_120"
       - "rse_fortree_city" #Because of the lack of appropriate themes
 
+  - events: ["BIOMETAG=IS_SNOWY || BIOMETAG=IS_ICY || BIOME=frozen_river || BIOME=cold_ocean", "BIOMETAG=IS_COLD"]
+    forceStopMusicOnValid: true
+    forceStartMusicOnValid: true
+    songs:
+      - "dppt_route_216_day"
+      - "dppt_route_216_night"
+      - "dppt_mt._coronet" # Mostly a snowy area - i'd say this is valid
+      - "bw2_frozen_city"
+      - "bw_cold_storage" #same as twist mountain
+      - "bw2_route_19_winter"
+      - "bw_route_12_winter"
+      - "bw_route_22_winter"
+      - "bw_route_2_winter"
+      - "bw_route_4_winter"
+      - "bw_route_6_winter"
+
+
   - events: ["BIOMETAG=IS_FOREST || BIOMETAG=IS_TAIGA", "DAY"]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
@@ -527,30 +552,6 @@ entries:
       - "rse_petalburg_woods"
       - "bw_lostlorn_forest"
       - "dppt_great_marsh"
-
-  - events: ["BIOMETAG=IS_SNOWY || BIOMETAG=IS_ICY || BIOME=frozen_river || BIOME=cold_ocean", "BIOMETAG=IS_COLD"]
-    forceStopMusicOnValid: true
-    forceStartMusicOnValid: true
-    songs:
-      - "dppt_route_216_day"
-      - "dppt_route_216_night"
-      - "dppt_mt._coronet" # Mostly a snowy area - i'd say this is valid
-      - "bw2_frozen_city"
-      - "bw_cold_storage" #same as twist mountain
-      - "bw2_route_19_winter"
-      - "bw_route_12_winter"
-      - "bw_route_22_winter"
-      - "bw_route_2_winter"
-      - "bw_route_4_winter"
-      - "bw_route_6_winter"
-
-  - events: ["BIOMETAG=IS_MOUNTAIN", "BIOMETAG=IS_SNOWY || BIOMETAG=IS_ICY"]
-    forceStopMusicOnValid: true
-    forceStartMusicOnValid: true
-    songs:
-      - "bw2_frozen_city"
-      - "dppt_mt._coronet"
-      - "hgss_dark_cave" #Same theme as ice path and mt. silver
 
   - events: ["BIOMETAG=IS_DESERT || BIOMETAG=IS_BADLANDS"]
     forceStopMusicOnValid: true
