@@ -29,6 +29,125 @@ entries:
       - "rse_opening_movie_2"
       - "rse_title_screen"
 
+  - events: [ "BLOCK=legendarymonuments:palkia_pedestal,1 || BLOCK=legendarymonuments:dialga_pedestal,1" ]
+    forceStopMusicOnValid: true
+    forceStartMusicOnValid: true
+    songs:
+      - "dppt_spear_pillar"
+
+  - events: [ "BLOCK=legendarymonuments:giratina_pedestal,1" ]
+    forceStopMusicOnValid: true
+    forceStartMusicOnValid: true
+    songs:
+      - "dppt_giratina_appears"
+
+  - events: [ "BLOCK=legendarymonuments:heatran_pedestal,1" ]
+    forceStopMusicOnValid: true
+    forceStartMusicOnValid: true
+    songs:
+      - "dppt_stark_mountain"
+
+  # Dojos
+  - events: [ "BLOCK=minecraft:light_blue_concrete,100", "BLOCK=minecraft:yellow_concrete,30", "BLOCK=minecraft:lime_concrete,8", "BLOCK=chipped:fancy_glowstone_lantern,4" ]
+    forceStopMusicOnValid: true
+    forceStartMusicOnValid: true
+    songs:
+      - "hgss_sprout_tower"
+
+  - events: [ "BLOCK=minecraft:white_wool,100", "BLOCK=minecraft:blue_concrete,100 || BLOCK=minecraft:red_concrete,100", "BLOCK=chipped:carved_stripped_spruce_log,50"]
+    forceStopMusicOnValid: true
+    forceStartMusicOnValid: true
+    songs:
+      - "hgss_sprout_tower"
+
+
+  # Lake caverns
+  - events: [ "BLOCK=legendarymonuments:pokemon_trial_spawner,1", "BLOCK=minecraft:stone_stairs,5", "BLOCK=minecraft:stone,25" ]
+    forceStopMusicOnValid: true
+    forceStartMusicOnValid: true
+    songs:
+      - "dppt_lake_caverns"
+
+  # Turnback cave
+  - events: [ "BLOCK=legendarymonuments:pokemon_trial_spawner,1", "BLOCK=chipped:simple_tuff_pillar,30" ]
+    forceStopMusicOnValid: true
+    forceStartMusicOnValid: true
+    songs:
+      - "dppt_old_chateau"
+
+  - events: [ "BLOCK=legendarymonuments:origin_glass,20 || BLOCK=legendarymonuments:origin_glass_stairs,20" ]
+    forceStopMusicOnValid: true
+    forceStartMusicOnValid: true
+    songs:
+      - "dppt_hall_of_origin"
+
+  - events: [ "BLOCK=legendarymonuments:deoxys_pedestal,1" ]
+    forceStopMusicOnValid: true
+    forceStartMusicOnValid: true
+    songs:
+      - "frlg_deoxys_appearance"
+
+  # Snowpoint temple
+  - events: [ "BLOCK=legendarymonuments:regirock_lock,1 || BLOCK=legendarymonuments:regice_lock,1 || BLOCK=legendarymonuments:registeel_lock,1 || BLOCK=legendarymonuments:regileki_lock,1 || BLOCK=legendarymonuments:elekidrago_lock,1 || BLOCK=legendarymonuments:regigigas_lock,1" ]
+    forceStopMusicOnValid: true
+    forceStartMusicOnValid: true
+    songs:
+      - "rse_sealed_chamber"
+
+  - events: [ "BLOCK=legendarymonuments:groudon_pedestal,1 || BLOCK=legendarymonuments:kyogre_pedestal,1" ]
+    forceStopMusicOnValid: true
+    forceStartMusicOnValid: true
+    songs:
+      - "rse_cave_of_origin"
+
+  - events: [ "BLOCK=legendarymonuments:rayquaza_pedestal,1" ]
+    forceStopMusicOnValid: true
+    forceStartMusicOnValid: true
+    songs:
+      - "rse_mt._chimney"
+
+  # Bell tower, both
+  - events: [ "BLOCK=legendarymonuments:ho_oh_pedestal,1" ]
+    forceStopMusicOnValid: true
+    forceStartMusicOnValid: true
+    songs:
+      - "hgss_bell_tower"
+  - events: [ "BLOCK=chipped:layered_stripped_acacia_log,40", "BLOCK=chipped:reinforced_stripped_acacia_log,20", "BLOCK=minecraft:warped_stairs,60" ]
+    forceStopMusicOnValid: true
+    forceStartMusicOnValid: true
+    songs:
+      - "hgss_bell_tower"
+
+  - events: [ "BLOCK=legendarymonuments:lugia_pedestal,1" ]
+    forceStopMusicOnValid: true
+    forceStartMusicOnValid: true
+    songs:
+      - "hgss_union_cave"
+      - "bw_abyssal_ruins" #I mean it is a very good fit despite the generation difference
+
+  - events: [ "BLOCK=legendarymonuments:suicune_pedestal,1 || BLOCK=legendarymonuments:entei_pedestal,1 || BLOCK=legendarymonuments:raikou_pedestal,1" ]
+    forceStopMusicOnValid: true
+    forceStartMusicOnValid: true
+    songs:
+      - "hgss_burned_tower"
+
+  - events: [ "BLOCK=legendarymonuments:zekrom_pedestal,1 || BLOCK=legendarymonuments:reshirham_pedestal,1 || BLOCK=legendarymonuments:kyurem_pedestal,1" ]
+    forceStopMusicOnValid: true
+    forceStartMusicOnValid: true
+    songs:
+      - "bw_dragonspiral_tower"
+
+
+  # ==========================================
+  # DISTORTION WORLD
+  # ==========================================
+
+  - events: ["DIM=THE_END || BLOCK=legendarymonuments:distortion_cobblestone,100"]
+    forceStopMusicOnValid: true
+    forceStartMusicOnValid: true
+    songs:
+      - "dppt_distortion_world"
+
 
   - events: ["BIOMETAG=DEEP_OCEAN", "BLOCK=minecraft:prismarine,200"]
     forceStopMusicOnValid: true
@@ -73,15 +192,7 @@ entries:
       - "bw_driftveil_drawbridge"
       - "bw_marvelous_bridge"
 
-  # ==========================================
-  # DISTORTION WORLD
-  # ==========================================
 
-  - events: ["DIM=THE_END || BLOCK=legendarymonuments:distortion_cobblestone,100"]
-    forceStopMusicOnValid: true
-    forceStartMusicOnValid: true
-    songs:
-      - "dppt_distortion_world"
   # ==========================================
   # BIOME-SPECIFIC VILLAGE MUSIC (VILLAGE)
   # ==========================================
@@ -291,84 +402,6 @@ entries:
   #     - "rse_oceanic_museum"
   #     - "hgss_s.s._aqua"
 
-  - events: [ "BLOCK=legendarymonuments:palkia_pedestal,1 || BLOCK=legendarymonuments:dialga_pedestal,1" ]
-    forceStopMusicOnValid: true
-    forceStartMusicOnValid: true
-    songs:
-      - "dppt_spear_pillar"
-
-  - events: [ "BLOCK=legendarymonuments:giratina_pedestal,1" ]
-    forceStopMusicOnValid: true
-    forceStartMusicOnValid: true
-    songs:
-      - "dppt_giratina_appears"
-
-  - events: [ "BLOCK=legendarymonuments:azelf_pedestal,1 || BLOCK=legendarymonuments:mesprit_pedestal,1 || BLOCK=legendarymonuments:uxie_pedestal,1" ]
-    forceStopMusicOnValid: true
-    forceStartMusicOnValid: true
-    songs:
-      - "dppt_lake_caverns"
-
-  - events: [ "BLOCK=legendarymonuments:arceus_pedestal,1" ]
-    forceStopMusicOnValid: true
-    forceStartMusicOnValid: true
-    songs:
-      - "dppt_hall_of_origin"
-
-  - events: [ "BLOCK=legendarymonuments:regigigas_lock,1" ]
-    forceStopMusicOnValid: true
-    forceStartMusicOnValid: true
-    songs:
-      - "dppt_eterna_forest" #what were they thinking
-
-  - events: [ "BLOCK=legendarymonuments:deoxys_pedestal,1" ]
-    forceStopMusicOnValid: true
-    forceStartMusicOnValid: true
-    songs:
-      - "frlg_deoxys_appearance"
-
-  - events: [ "BLOCK=legendarymonuments:regirock_lock,1 || BLOCK=legendarymonuments:regice_lock,1 || BLOCK=legendarymonuments:registeel_lock,1" ]
-    forceStopMusicOnValid: true
-    forceStartMusicOnValid: true
-    songs:
-      - "rse_sealed_chamber"
-
-  - events: [ "BLOCK=legendarymonuments:groudon_pedestal,1 || BLOCK=legendarymonuments:kyogre_pedestal,1" ]
-    forceStopMusicOnValid: true
-    forceStartMusicOnValid: true
-    songs:
-      - "rse_cave_of_origin"
-
-  - events: [ "BLOCK=legendarymonuments:rayquaza_pedestal,1" ]
-    forceStopMusicOnValid: true
-    forceStartMusicOnValid: true
-    songs:
-      - "rse_mt._chimney"
-
-  - events: [ "BLOCK=legendarymonuments:hooh_pedestal,1" ]
-    forceStopMusicOnValid: true
-    forceStartMusicOnValid: true
-    songs:
-      - "hgss_bell_tower"
-
-  - events: [ "BLOCK=legendarymonuments:lugia_pedestal,1" ]
-    forceStopMusicOnValid: true
-    forceStartMusicOnValid: true
-    songs:
-      - "hgss_union_cave"
-
-  - events: [ "BLOCK=legendarymonuments:suicune_pedestal,1 || BLOCK=legendarymonuments:entei_pedestal,1 || BLOCK=legendarymonuments:raikou_pedestal,1" ]
-    forceStopMusicOnValid: true
-    forceStartMusicOnValid: true
-    songs:
-      - "hgss_burned_tower"
-
-  - events: [ "BLOCK=legendarymonuments:zekrom_pedestal,1 || BLOCK=legendarymonuments:reshirham_pedestal,1 || BLOCK=legendarymonuments:kyurem_pedestal,1" ]
-    forceStopMusicOnValid: true
-    forceStartMusicOnValid: true
-    songs:
-      - "bw_dragonspiral_tower"
-
   # ==========================================
   # EXTREME ENVIRONMENTS & NATURAL WILDERNESS
   # ==========================================
@@ -494,7 +527,7 @@ entries:
   #     - "bw_white_forest"
   #     - "dppt_lake"
 
-  - events: ["BIOMETAG=IS_JUNGLE || BIOME=JUNGLE "]
+  - events: ["BIOMETAG=IS_JUNGLE || BIOME=JUNGLE"]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
     songs:
@@ -503,6 +536,7 @@ entries:
       - "rse_route_120"
       - "rse_fortree_city" #Because of the lack of appropriate themes
 
+  # make sure snowy and is_cold is above is_taiga, because otherwise snowy taigas will play regular ahh forest themes.
   - events: ["BIOMETAG=IS_SNOWY || BIOMETAG=IS_ICY || BIOME=frozen_river || BIOME=cold_ocean", "BIOMETAG=IS_COLD"]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
@@ -519,7 +553,17 @@ entries:
       - "bw_route_4_winter"
       - "bw_route_6_winter"
 
+  # Should probably be above is_forest
+  - events: ["BIOMETAG=IS_SWAMP"]
+    forceStopMusicOnValid: true
+    forceStartMusicOnValid: true
+    songs:
+      - "hgss_union_cave"
+      - "rse_petalburg_woods"
+      - "bw_lostlorn_forest"
+      - "dppt_great_marsh"
 
+  # make sure snowy and is_cold is above is_taiga, because otherwise snowy taigas will play regular ahh forest themes.
   - events: ["BIOMETAG=IS_FOREST || BIOMETAG=IS_TAIGA", "DAY"]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
@@ -543,15 +587,6 @@ entries:
       - "frlg_viridian_forest"
       - "hgss_union_cave"
       - "rse_petalburg_woods"
-
-  - events: ["BIOMETAG=IS_SWAMP"]
-    forceStopMusicOnValid: true
-    forceStartMusicOnValid: true
-    songs:
-      - "hgss_union_cave"
-      - "rse_petalburg_woods"
-      - "bw_lostlorn_forest"
-      - "dppt_great_marsh"
 
   - events: ["BIOMETAG=IS_DESERT || BIOMETAG=IS_BADLANDS"]
     forceStopMusicOnValid: true
