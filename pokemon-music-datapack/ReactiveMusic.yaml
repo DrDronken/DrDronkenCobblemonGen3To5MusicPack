@@ -9,10 +9,6 @@ musicSwitchSpeed: INSTANT
 musicDelayLength: NORMAL
 
 entries:
-  # ==========================================
-  # SUBMERGED & UNDERWATER (HIGH PRIORITY)
-  # ==========================================
-
   - events: ["MAIN_MENU"]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
@@ -35,11 +31,19 @@ entries:
     songs:
       - "dppt_spear_pillar"
 
+  # Distortion world, generic theme that alters when near the pedestal.
   - events: [ "BLOCK=legendarymonuments:giratina_pedestal,1" ]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
     songs:
       - "dppt_giratina_appears"
+
+  - events: ["DIM=THE_END || BLOCK=legendarymonuments:distortion_cobblestone,100"]
+    forceStopMusicOnValid: true
+    forceStartMusicOnValid: true
+    songs:
+      - "dppt_distortion_world"
+
 
   - events: [ "BLOCK=legendarymonuments:heatran_pedestal,1" ]
     forceStopMusicOnValid: true
@@ -47,21 +51,8 @@ entries:
     songs:
       - "dppt_stark_mountain"
 
-  # Dojos
-  - events: [ "BLOCK=minecraft:light_blue_concrete,100", "BLOCK=minecraft:yellow_concrete,30", "BLOCK=minecraft:lime_concrete,8", "BLOCK=chipped:fancy_glowstone_lantern,4" ]
-    forceStopMusicOnValid: true
-    forceStartMusicOnValid: true
-    songs:
-      - "hgss_sprout_tower"
-
-  - events: [ "BLOCK=minecraft:white_wool,100", "BLOCK=minecraft:blue_concrete,100 || BLOCK=minecraft:red_concrete,100", "BLOCK=chipped:carved_stripped_spruce_log,50"]
-    forceStopMusicOnValid: true
-    forceStartMusicOnValid: true
-    songs:
-      - "hgss_sprout_tower"
-
-
   # Lake caverns
+  #  TODO - test if the condition works
   - events: [ "BLOCK=legendarymonuments:pokemon_trial_spawner,1", "BLOCK=minecraft:stone_stairs,5", "BLOCK=minecraft:stone,25" ]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
@@ -69,18 +60,21 @@ entries:
       - "dppt_lake_caverns"
 
   # Turnback cave
+  # TODO - I did this at night - it's probably time to get this theme to play wherever you are in Turnback Cave rather than just in the trial chambers.
   - events: [ "BLOCK=legendarymonuments:pokemon_trial_spawner,1", "BLOCK=chipped:simple_tuff_pillar,30" ]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
     songs:
       - "dppt_old_chateau"
 
+  # Hall of Origin
   - events: [ "BLOCK=legendarymonuments:origin_glass,20 || BLOCK=legendarymonuments:origin_glass_stairs,20" ]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
     songs:
       - "dppt_hall_of_origin"
 
+  # TODO - verify existance
   - events: [ "BLOCK=legendarymonuments:deoxys_pedestal,1" ]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
@@ -94,6 +88,7 @@ entries:
     songs:
       - "rse_sealed_chamber"
 
+  # Don't exist yet - awaiting release
   - events: [ "BLOCK=legendarymonuments:groudon_pedestal,1 || BLOCK=legendarymonuments:kyogre_pedestal,1" ]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
@@ -106,7 +101,7 @@ entries:
     songs:
       - "rse_mt._chimney"
 
-  # Bell tower, both
+  # Bell tower, Ho-Oh pedestal is atop Bell Tower but i'd like the theme to play when you enter the building.
   - events: [ "BLOCK=legendarymonuments:ho_oh_pedestal,1" ]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
@@ -118,42 +113,59 @@ entries:
     songs:
       - "hgss_bell_tower"
 
+  # Lugia's temple is not large enough to prevent the theme from playing when you enter it. That, combined with the fact that Whirlpool Islands don't have a separate team makes me not really care.
   - events: [ "BLOCK=legendarymonuments:lugia_pedestal,1" ]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
     songs:
       - "hgss_union_cave"
-      - "bw_abyssal_ruins" #I mean it is a very good fit despite the generation difference
+      - "bw_abyssal_ruins" #I mean it is a very good fit despite the generation mismatch
 
+  # I am yet to find Burned Tower in any game, and the locate structure command doesn't give the burned tower as an option.
+  # TODO - find and test
   - events: [ "BLOCK=legendarymonuments:suicune_pedestal,1 || BLOCK=legendarymonuments:entei_pedestal,1 || BLOCK=legendarymonuments:raikou_pedestal,1" ]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
     songs:
       - "hgss_burned_tower"
 
+  # Dragonspiral Tower
+  # TODO - Adjust so that it plays when you're in dragonspiral tower, even when not near the pedestals.
   - events: [ "BLOCK=legendarymonuments:zekrom_pedestal,1 || BLOCK=legendarymonuments:reshirham_pedestal,1 || BLOCK=legendarymonuments:kyurem_pedestal,1" ]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
     songs:
       - "bw_dragonspiral_tower"
 
-
   # ==========================================
-  # DISTORTION WORLD
+  # SPECIAL STRUCTURES
   # ==========================================
 
-  - events: ["DIM=THE_END || BLOCK=legendarymonuments:distortion_cobblestone,100"]
+
+  # Dojos
+  - events: [ "BLOCK=minecraft:light_blue_concrete,100", "BLOCK=minecraft:yellow_concrete,30", "BLOCK=minecraft:lime_concrete,8", "BLOCK=chipped:fancy_glowstone_lantern,4" ]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
     songs:
-      - "dppt_distortion_world"
+      - "hgss_sprout_tower"
 
+  # Not even sure if there are other variants this doesn't touch
+  - events: [ "BLOCK=minecraft:white_wool,100", "BLOCK=minecraft:blue_concrete,100 || BLOCK=minecraft:red_concrete,100", "BLOCK=chipped:carved_stripped_spruce_log,50"]
+    forceStopMusicOnValid: true
+    forceStartMusicOnValid: true
+    songs:
+      - "hgss_sprout_tower"
 
-  - events: ["BIOMETAG=DEEP_OCEAN", "BLOCK=minecraft:prismarine,200"]
+  # Underwater temples (serve no purpose in cobblemon. It's kind of a gimmick to have a theme for them at all.)
+  - events: ["BLOCK=minecraft:prismarine,200"]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
     songs:
       - "bw_abyssal_ruins"
+
+  # ==========================================
+  # SUBMERGED & UNDERWATER
+  # ==========================================
 
   - events: ["UNDERGROUND || DEEP_UNDERGROUND || BIOMETAG=IS_CAVE", "UNDERWATER"]
     forceStopMusicOnValid: true
@@ -209,7 +221,11 @@ entries:
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
     songs:
+      - "bw_pokemon_center"
       - "dppt_pokemon_center_day"
+      - "frlg_pokemon_center"
+      - "hgss_pokemon_center"
+      - "rse_pokemon_center"
 
   - events:
       [
@@ -509,10 +525,11 @@ entries:
       - "frlg_surf"
       - "rse_crossing_the_sea"
       - "hgss_s.s._aqua"
+      - "bw_royal_unova"
+      # While i'm certain the lake theme should stay, i'm not sure about the route themes here.
+      - "dppt_lake"
       - "rse_route_110"
       - "hgss_route_47"
-      - "bw_royal_unova"
-      - "dppt_lake"
 
   # - events: ["BIOMETAG=IS_FOREST || BIOMETAG=IS_SWAMP || BIOMETAG=IS_TAIGA"]
   #   forceStopMusicOnValid: true
@@ -562,6 +579,7 @@ entries:
       - "rse_petalburg_woods"
       - "bw_lostlorn_forest"
       - "dppt_great_marsh"
+      - "dppt_route_209_day"
 
   # make sure snowy and is_cold is above is_taiga, because otherwise snowy taigas will play regular ahh forest themes.
   - events: ["BIOMETAG=IS_FOREST || BIOMETAG=IS_TAIGA", "DAY"]
