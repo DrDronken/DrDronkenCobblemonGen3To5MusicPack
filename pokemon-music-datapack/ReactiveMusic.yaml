@@ -25,11 +25,20 @@ entries:
       - "rse_opening_movie_2"
       - "rse_title_screen"
 
+  # Spear Pillar
   - events: [ "BLOCK=legendarymonuments:palkia_pedestal,1 || BLOCK=legendarymonuments:dialga_pedestal,1" ]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
     songs:
       - "dppt_spear_pillar"
+
+  # Apparently there's that many quartz block bricks in this thing
+  - events: [ "BLOCK=chipped:layed_quartz_block_bricks,4000", "BLOCK=chipped:simple_blue_ice_pillar,100", "BLOCK=chipped:simple_quartz_block_pillar,100", "BLOCK=chipped:ad_astra_ochre_froglight,4" ]
+    forceStopMusicOnValid: true
+    forceStartMusicOnValid: true
+    songs:
+      - "dppt_spear_pillar"
+
 
   # Distortion world, generic theme that alters when near the pedestal.
   - events: [ "BLOCK=legendarymonuments:giratina_pedestal,1" ]
@@ -38,7 +47,7 @@ entries:
     songs:
       - "dppt_giratina_appears"
 
-  - events: ["DIM=THE_END || BLOCK=legendarymonuments:distortion_cobblestone,100"]
+  - events: ["DIM=THE_END || BLOCK=legendarymonuments:distortion_cobblestone,1000"]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
     songs:
@@ -51,21 +60,20 @@ entries:
     songs:
       - "dppt_stark_mountain"
 
+  # Turnback cave
+  - events: [ "BLOCK=chipped:weathered_dirt,300", "BLOCK=chipped:smooth_dirt_column,200", "BLOCK=chipped:layered_cyan_terracotta,200", "BLOCK=chipped:fine_lodestone_pillar,100", "BLOCK=chipped:simple_tuff_pillar,50", "BLOCK=chipped:eroded_dirt,40", "BLOCK=chipped:overlapping_dirt_tiles,20", "BLOCK=chipped:cyan_terracotta_bricks,20" ]
+    forceStopMusicOnValid: true
+    forceStartMusicOnValid: true
+    songs:
+      - "dppt_old_chateau"
   # Lake caverns
-  #  TODO - test if the condition works
-  - events: [ "BLOCK=legendarymonuments:pokemon_trial_spawner,1", "BLOCK=minecraft:stone_stairs,5", "BLOCK=minecraft:stone,25" ]
+  # If none of the others apply - it's likely one of the lake caverns
+  - events: [ "BLOCK=legendarymonuments:pokemon_trial_spawner,1" ]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
     songs:
       - "dppt_lake_caverns"
 
-  # Turnback cave
-  # TODO - I did this at night - it's probably time to get this theme to play wherever you are in Turnback Cave rather than just in the trial chambers.
-  - events: [ "BLOCK=legendarymonuments:pokemon_trial_spawner,1", "BLOCK=chipped:simple_tuff_pillar,30" ]
-    forceStopMusicOnValid: true
-    forceStartMusicOnValid: true
-    songs:
-      - "dppt_old_chateau"
 
   # Hall of Origin
   - events: [ "BLOCK=legendarymonuments:origin_glass,20 || BLOCK=legendarymonuments:origin_glass_stairs,20" ]
