@@ -238,6 +238,22 @@ entries:
       - "bw_marvelous_bridge"
 
 
+  # Traditional village - hopefully this is enough
+  - events: [
+      "BLOCK=chipped:sanded_dirt,70",
+      "BLOCK=minecraft:packed_mud,60",
+      "BLOCK=minecraft:stone_bricks,60",
+      "BLOCK=minecraft:dark_oak_slab,50",
+      "BLOCK=minecraft:dirt_path,40",
+      "BLOCK=minecraft:stone_brick_stairs,20",
+      "BLOCK=minecraft:dark_oak_stairs,20"
+    ]
+    forceStopMusicOnValid: true
+    forceStartMusicOnValid: true
+    songs:
+      - "hgss_ecruteak_city"
+
+
   # ==========================================
   # BIOME-SPECIFIC VILLAGE MUSIC (VILLAGE)
   # ==========================================
