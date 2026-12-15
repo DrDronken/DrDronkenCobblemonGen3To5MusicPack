@@ -68,7 +68,8 @@ entries:
       - "dppt_old_chateau"
   # Lake caverns
   # If none of the others apply - it's likely one of the lake caverns
-  - events: [ "BLOCK=legendarymonuments:pokemon_trial_spawner,1" ]
+  # They're always surrounded by water.
+  - events: [ "BLOCK=legendarymonuments:pokemon_trial_spawner,1", "BLOCK=minecraft:water,6000" ]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
     songs:
@@ -95,6 +96,20 @@ entries:
     forceStartMusicOnValid: true
     songs:
       - "rse_sealed_chamber"
+  # Snowpoint Temple, taken from the center, multiplied by .15 and rounded
+  - events: [
+      "BLOCK=chipped:layed_dark_prismarine_bricks,400",
+      "BLOCK=chipped:etched_dark_prismarine_bricks,215",
+      "BLOCK=chipped:cut_dark_prismarine_column,100",
+      "BLOCK=chipped:rounded_dark_prismarine_bricks,150",
+      "BLOCK=minecraft:waxed_oxidized_cut_copper_stairs,60",
+      "BLOCK=chipped:chipped_waxed_oxidized_copper,60",
+      "BLOCK=chipped:offset_andesite_bricks,60"
+    ]
+    forceStopMusicOnValid: true
+    forceStartMusicOnValid: true
+    songs:
+      - "rse_sealed_chamber"
 
   # Don't exist yet - awaiting release
   - events: [ "BLOCK=legendarymonuments:groudon_pedestal,1 || BLOCK=legendarymonuments:kyogre_pedestal,1" ]
@@ -115,7 +130,17 @@ entries:
     forceStartMusicOnValid: true
     songs:
       - "hgss_bell_tower"
-  - events: [ "BLOCK=chipped:layered_stripped_acacia_log,40", "BLOCK=chipped:reinforced_stripped_acacia_log,20", "BLOCK=minecraft:warped_stairs,60" ]
+   # Made at the entrance, hopefully this matches
+  - events: [
+      "BLOCK=chipped:hewn_mangrove_planks,151",
+      "BLOCK=chipped:smooth_jungle_planks,142",
+      "BLOCK=minecraft:mangrove_stairs,146",
+      "BLOCK=minecraft:warped_slab,86",
+      "BLOCK=minecraft:dark_prismarine_slab,38",
+      "BLOCK=chipped:layered_stripped_acacia_log,30",
+      "BLOCK=chipped:railed_mangrove_planks,30",
+      "BLOCK=chipped:checkered_mangrove_trapdoor,25"
+    ]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
     songs:
