@@ -364,7 +364,7 @@ entries:
       - "bw_opelucid_city_white"
 
   # 5. Forest / Swamp Woodland Settlements and jungle settlements
-  - events: ["VILLAGE", "BIOMETAG=IS_FOREST || BIOMETAG=IS_SWAMP || BIOMETAG=IS_TAIGA || BIOMETAG=IS_JUNGLE"]
+  - events: ["VILLAGE", "BIOMETAG=IS_FOREST || BIOMETAG=IS_SWAMP || BIOMETAG=IS_TAIGA || BIOMETAG=IS_JUNGLE || BIOME=JUNGLE"]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
     songs:
