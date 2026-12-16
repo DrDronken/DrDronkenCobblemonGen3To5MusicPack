@@ -83,13 +83,6 @@ entries:
     songs:
       - "dppt_hall_of_origin"
 
-  # TODO - verify existance
-  - events: [ "BLOCK=legendarymonuments:deoxys_pedestal,1" ]
-    forceStopMusicOnValid: true
-    forceStartMusicOnValid: true
-    songs:
-      - "frlg_deoxys_appearance"
-
   # Snowpoint temple
   - events: [ "BLOCK=legendarymonuments:regirock_lock,1 || BLOCK=legendarymonuments:regice_lock,1 || BLOCK=legendarymonuments:registeel_lock,1 || BLOCK=legendarymonuments:regileki_lock,1 || BLOCK=legendarymonuments:elekidrago_lock,1 || BLOCK=legendarymonuments:regigigas_lock,1" ]
     forceStopMusicOnValid: true
@@ -118,11 +111,20 @@ entries:
     songs:
       - "rse_cave_of_origin"
 
+  # Don't exist yet - awaiting release
   - events: [ "BLOCK=legendarymonuments:rayquaza_pedestal,1" ]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
     songs:
       - "rse_mt._chimney"
+
+  # Don't exist yet - awaiting release
+  - events: [ "BLOCK=legendarymonuments:deoxys_pedestal,1" ]
+    forceStopMusicOnValid: true
+    forceStartMusicOnValid: true
+    songs:
+      - "frlg_deoxys_appearance"
+
 
   # Bell tower, Ho-Oh pedestal is atop Bell Tower but i'd like the theme to play when you enter the building.
   - events: [ "BLOCK=legendarymonuments:ho_oh_pedestal,1" ]
@@ -471,16 +473,6 @@ entries:
   # EXTREME ENVIRONMENTS & NATURAL WILDERNESS
   # ==========================================
 
-  - events: ["BIOME=soul_sand_valley"]
-    forceStopMusicOnValid: true
-    forceStartMusicOnValid: true
-    songs:
-      - "rse_drought"
-      - "bw_relic_castle"
-      - "bw_abyssal_ruins"
-      - "dppt_old_chateau"
-      - "frlg_pokemon_tower"
-
   - events: ["BIOME=legendarymonuments:plains_of_death"]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
@@ -499,6 +491,7 @@ entries:
       - "bw_n_castle"
       - "bw_theres_trouble"
       - "bw_ghetsis_ambitions"
+      - "bw2_aboard_the_plasma_frigate"
       - "dppt_special_program_search_for_the_red_gyarados"
       - "dppt_stark_mountain"
       - "rse_mt._pyre"
@@ -511,6 +504,8 @@ entries:
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
     songs:
+      - "bw_dreamyard"
+      - "bw_route_2_spring"
       - "bw_undella_town_springautumnwinter"
       - "dppt_amity_square"
       - "dppt_floaroma_town_day"
@@ -524,14 +519,14 @@ entries:
     songs:
       - "bw2_frozen_city"
       - "dppt_mt._coronet"
+      - "bw2_reversal_mountain_black" # This version is a lot darker. I don't know why these differences between versions exist.
       - "hgss_dark_cave" #Same theme as ice path and mt. silver
 
   - events: [ "BIOMETAG=IS_MOUNTAIN || BIOMETAG=IS_MOUNTAIN_PEAK || BIOMETAG=IS_MOUNTAIN_SLOPE" ]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
     songs:
-      - "bw2_reversal_mountain_black"
-      - "bw2_reversal_mountain_white"
+      - "bw2_reversal_mountain_white" # This version is a lot more upbeat. I don't know why these differences between versions exist.
       - "bw2_road_to_reversal_mountain"
       - "bw_dragonspiral_tower_top_floor"
       - "dppt_mt._coronet"
@@ -546,22 +541,22 @@ entries:
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
     songs:
+      - "bw2_underground_ruins"
+      - "bw_chargestone_cave"
       - "dppt_mt._coronet"
       - "dppt_oreburgh_gate" # And ravaged path
+      - "dppt_oreburgh_mine"
+      - "frlg_mt._moon"
+      - "frlg_victory_road"
       - "hgss_mt._moon"
       - "hgss_olivine_lighthouse"
       - "hgss_ruins_of_alph"
       - "hgss_dark_cave" # same as mt. silver
       - "hgss_union_cave"
-      - "frlg_victory_road"
+      - "hgss_dragons_den"
       - "rse_victory_road"
       - "dppt_victory_road"
       - "hgss_victory_road"
-      - "rse_sealed_chamber"
-      - "bw2_underground_ruins"
-      - "bw_chargestone_cave"
-      - "dppt_oreburgh_mine"
-      - "frlg_mt._moon"
 
   - events: ["BIOMETAG=IS_RIVER || BIOMETAG=IS_OCEAN || BOAT"]
     forceStopMusicOnValid: true
@@ -580,19 +575,6 @@ entries:
       - "rse_route_110"
       - "hgss_route_47"
 
-  # - events: ["BIOMETAG=IS_FOREST || BIOMETAG=IS_SWAMP || BIOMETAG=IS_TAIGA"]
-  #   forceStopMusicOnValid: true
-  #   forceStartMusicOnValid: true
-  #   songs:
-  #     - "rse_petalburg_woods"
-  #     - "hgss_viridian_forest"
-  #     - "hgss_union_cave" # Apparently this theme plays in ilex forest, for crying out loud
-  #     - "dppt_eterna_forest"
-  #     - "bw_lostlorn_forest"
-  #     - "bw_musical_forest_stroll"
-  #     - "bw_white_forest"
-  #     - "dppt_lake"
-
   - events: ["BIOMETAG=IS_JUNGLE || BIOME=JUNGLE"]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
@@ -609,15 +591,16 @@ entries:
     songs:
       - "dppt_route_216_day"
       - "dppt_route_216_night"
+      - "dppt_route_228_night" # I know. It's a preference thing. The percussion elements of this track are similar to Route 216, i think it's a fit. You may not. Flame my inbox if you must.
       - "dppt_mt._coronet" # Mostly a snowy area - i'd say this is valid
-      - "bw2_frozen_city"
       - "bw_cold_storage" #same as twist mountain
-      - "bw2_route_19_winter"
-      - "bw_route_12_winter"
-      - "bw_route_22_winter"
       - "bw_route_2_winter"
       - "bw_route_4_winter"
       - "bw_route_6_winter"
+      - "bw_route_12_winter"
+      - "bw2_frozen_city"
+      - "bw2_route_19_winter"
+      - "bw2_route_22_winter"
 
   # Should probably be above is_forest
   - events: ["BIOMETAG=IS_SWAMP"]
@@ -671,8 +654,9 @@ entries:
     forceStartMusicOnValid: true
     songs:
       - "bw_route_1"
+      - "bw_route_2_summer"
       - "bw_route_6_summer"
-      - "bw_dreamyard"
+      - "bw2_route_19_autumn"
       - "dppt_amity_square"
       - "dppt_route_201_day"
       - "dppt_route_203_day"
