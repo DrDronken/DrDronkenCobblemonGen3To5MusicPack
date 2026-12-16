@@ -156,9 +156,9 @@ entries:
       - "hgss_union_cave"
       - "bw_abyssal_ruins" #I mean it is a very good fit despite the generation mismatch
 
-  # I am yet to find Burned Tower in any game, and the locate structure command doesn't give the burned tower as an option.
-  # TODO - find and test
-  - events: [ "BLOCK=legendarymonuments:suicune_pedestal,1 || BLOCK=legendarymonuments:entei_pedestal,1 || BLOCK=legendarymonuments:raikou_pedestal,1" ]
+  # So apparently the pedestals are quite close to the entrance, and the structure isn't all that large anyways so they're detectable outside of the tower... I've made this an AND condition to hopefully limit this overlap.
+  # So with the AND condition it starts literally when you are on the steps into it. Otherwise only the Raikau pedestal is visible. Awesome.
+  - events: [ "BLOCK=legendarymonuments:suicune_pedestal,1", "BLOCK=legendarymonuments:entei_pedestal,1", "BLOCK=legendarymonuments:raikou_pedestal,1" ]
     forceStopMusicOnValid: true
     forceStartMusicOnValid: true
     songs:
@@ -171,6 +171,29 @@ entries:
     forceStartMusicOnValid: true
     songs:
       - "bw_dragonspiral_tower"
+  # Dragonspiral Tower
+  - events: [
+      "BLOCK=cobblemon:black_tumblestone_bricks,250",
+      "BLOCK=chipped:diorite_bricks,200",
+      "BLOCK=chipped:etched_diorite_bricks,60",
+      "BLOCK=minecraft:white_stained_glass,40",
+      "BLOCK=minecraft:polished_blackstone_bricks,30",
+      "BLOCK=chipped:calcite_bricks,30",
+      "BLOCK=cobblemon:black_tumblestone_brick_wall,10",
+      "BLOCK=cobblemon:black_tumblestone_brick_slab,10"
+    ]
+    forceStopMusicOnValid: true
+    forceStartMusicOnValid: true
+    songs:
+      - "bw_dragonspiral_tower"
+
+  # Liberty Garden
+  - events: [ "BLOCK=legendarymonuments:victini_lock,1" ]
+    forceStopMusicOnValid: true
+    forceStartMusicOnValid: true
+    songs:
+      - "bw_route_6_summer"
+
 
   # ==========================================
   # SPECIAL STRUCTURES
